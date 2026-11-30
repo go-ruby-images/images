@@ -38,6 +38,8 @@ github.com/go-images/images v0.3.0 h1:uj0bNC9HTvMZF4HvHf5XNVlXYB6zAr8uAdbieTMzuv
 github.com/go-images/images v0.3.0/go.mod h1:ep6TePdcpU6ESk2yHuapG9ybfznNsxgHOFOeRKsinZ8=
 github.com/go-images/images v0.3.1 h1:0ww5CLtVxtpmcBCK/jNCuET+bn2/suHhHs0HcMh/1yI=
 github.com/go-images/images v0.3.1/go.mod h1:zlQUIhHytf5zlwnTHOEBZBIRgVnBqH+6+ceQd92ASak=
+github.com/go-images/images v0.5.0 h1:dPCd8qwbqeYd03P6OLjQPCVJLk4VSBCtlN+6SAnSJD0=
+github.com/go-images/images v0.5.0/go.mod h1:zlQUIhHytf5zlwnTHOEBZBIRgVnBqH+6+ceQd92ASak=
 github.com/go-images/jpeg v0.2.0 h1:dn55cTczPdOJf+NQq+sETCFeov/KeP1haF1ES+FJa+4=
 github.com/go-images/jpeg v0.2.0/go.mod h1:2C1DevAM+HaQlysTLbSdyol8X/RlvmsXmHAXs9teAqo=
 github.com/go-images/jpeg v0.3.0 h1:i6CGNbN2YNEz8stBI0hXjN6UwVGwQ9zCh8LvFeD8fHg=

@@ -3,7 +3,7 @@ module github.com/go-ruby-images/images
 go 1.27.1
 
 require (
-	github.com/go-images/images v0.3.1
+	github.com/go-images/images v0.5.0
 	golang.org/x/image v0.48.0
 )
 
